@@ -45,3 +45,16 @@ def merge(nums1: List[int], m: int, nums2: List[int], n: int) -> List:
 
 
 print(merge([7, 8, 9, 0, 0, 0], 3, [2, 5, 6], 3))
+
+# Other solution
+
+
+def merge2(nums1: List[int], m: int, nums2: List[int], n: int) -> List:
+    # Do not return anything, modify nums1 in-place instead.
+    nums1[m:] = nums2
+    nums1.sort()
+
+    return nums1
+
+
+print(merge2([7, 8, 9, 0, 0, 0], 3, [2, 5, 6], 3))
